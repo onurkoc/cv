@@ -2,7 +2,7 @@
   "meta": {
     "lang": "de",
     "title": "Onur Koç – Lebenslauf",
-    "stand": "11/2026",
+    "stand": "12/2026",
     "pdf_file": "onur-koc-cv-de.pdf"
   },
   "person": {
@@ -165,18 +165,46 @@
   },
   "projects": [
     {
-      "id": "gare-de-lausanne",
-      "start": "2025",
+      "id": "astra-hi-winterthur",
+      "start": "2026",
+      "end": null,
+      "featured": false,
+      "name": "ASTRA HI – Tunnelüberprüfungen 2025–2029, ASTRA Filiale Winterthur",
+      "country": "Schweiz",
+      "function": "Senior Tunnelingenieur",
+      "client": "Bundesamt für Strassen ASTRA, Filiale Winterthur",
+      "cost": null,
+      "description": "Unabhängige Überprüfung der Hauptinspektionen (HI) der Strassentunnel der ASTRA-Filiale Winterthur, jährlich rund zehn Tunnelanlagen. Im ersten Jahr (HI 2025) zehn Tunnel an N03 und N04 im Raum Zürich und am Zürichsee, darunter Uetliberg-, Islisberg- und Hafnerbergtunnel, mit 79 Teilobjekten und rund 16 km Tunnellänge.",
+      "services": "Grob- und Detailsichtung der HI-Berichte und Triage; Begehungen in Nachtsperrungen; Logbücher als Bauwerkshistorie; Kurzberichte Unterhaltsmassnahmen (KBU)",
+      "phases": "Bewirtschaftung / Erhaltung"
+    },
+    {
+      "id": "zbt2",
+      "start": "2026",
       "end": null,
       "featured": true,
+      "name": "Zimmerberg-Basistunnel 2 (ZBT2)",
+      "country": "Schweiz",
+      "function": "Prüfingenieur",
+      "client": "SBB Infrastruktur",
+      "cost": null,
+      "description": "Neubaustrecke Zürich–Zug von rund 10,8 km Länge mit zwei Einspurtunneln und 23 Querverbindungen. Anschluss im Norden an den bestehenden Zimmerberg-Basistunnel, im Süden Portalbereich Litti (Baar). Vortrieb in der Oberen Süsswassermolasse mit quellfähigen Mergeln, Überlagerung bis 430 m.",
+      "services": "Unabhängige Prüfung von Nutzungsvereinbarung, Projektbasis, Statik und Plänen: konventioneller Vortrieb, Tagbautunnel und Tunnelrampe, Stützbauwerke, Schächte; eigene Vergleichsrechnungen (Plaxis 2D, AxisVM)",
+      "phases": "Auflageprojekt"
+    },
+    {
+      "id": "gare-de-lausanne",
+      "start": "2025",
+      "end": "2026",
+      "featured": false,
       "name": "Gare de Lausanne (Nouveau Métro)",
       "country": "Schweiz",
-      "function": "Projektleiter",
+      "function": "Projektleiter / Senior Tunnelingenieur",
       "client": "SBB / CFF",
       "cost": null,
       "description": "Im Rahmen des SBB-Programms «Léman 2030» wird der Bahnhof Lausanne umfassend erneuert: neue Perrons und Unterführungen bei laufendem Bahnbetrieb. Inbetriebnahme des ersten Abschnitts 2030, Gesamtfertigstellung bis 2037.",
       "services": "Unabhängige Prüfung der Tragwerksnachweise (entspricht einem Category 3 Check, UK): Bohrpfahlwände, Mikropfähle, Deckelbauweise, Baugrubenverbau; geotechnische Inspektion; Risikomanagement",
-      "phases": "Vorprojekt / Ausschreibung"
+      "phases": "Auflageprojekt"
     },
     {
       "id": "alto-maipo",
@@ -199,7 +227,7 @@
       "featured": false,
       "name": "AQUANOVO Trinkwasserversorgung, Zürich",
       "country": "Schweiz",
-      "function": "Projektleiter / Senior Tunnelingenieur",
+      "function": "Senior Tunnelingenieur",
       "client": "Stadt Zürich",
       "cost": null,
       "description": "Planung einer neuen Trinkwassertransportleitung für die Stadt Zürich. Vergleich von sieben Bauvarianten (1A–2B) mit Microtunnelling, Spülbohrung, TBM und offener Bauweise.",
@@ -213,7 +241,7 @@
       "featured": true,
       "name": "Cargo sous terrain",
       "country": "Schweiz",
-      "function": "Projektleiter / Senior Tunnelingenieur",
+      "function": "Projektleiter",
       "client": "CST",
       "cost": null,
       "description": "Unterirdisches Netz für den automatisierten, elektrischen Gütertransport in der Schweiz. Projektiert wurde ein 75 km langer einröhriger Tunnel, grösstenteils maschinell vorgetrieben (TBM, Abschnitte in Spritzbetonbauweise), mit Schächten und Portalen.",

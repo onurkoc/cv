@@ -2,7 +2,7 @@
   "meta": {
     "lang": "en",
     "title": "Onur Koç – Curriculum Vitae",
-    "stand": "11/2026",
+    "stand": "12/2026",
     "pdf_file": "onur-koc-cv-en.pdf"
   },
   "person": {
@@ -165,18 +165,46 @@
   },
   "projects": [
     {
-      "id": "gare-de-lausanne",
-      "start": "2025",
+      "id": "astra-hi-winterthur",
+      "start": "2026",
+      "end": null,
+      "featured": false,
+      "name": "ASTRA HI – Tunnel reviews 2025–2029, FEDRO Winterthur branch",
+      "country": "Switzerland",
+      "function": "Senior Tunnel Engineer",
+      "client": "Federal Roads Office FEDRO (ASTRA), Winterthur branch",
+      "cost": null,
+      "description": "Independent review of the principal inspections (HI) of the road tunnels of the FEDRO Winterthur branch, about ten tunnel facilities per year. In the first year (HI 2025) ten tunnels on the N03 and N04 around Zurich and Lake Zurich, including the Uetliberg, Islisberg and Hafnerberg tunnels, with 79 sub-structures and about 16 km of tunnel.",
+      "services": "Screening and detailed review of the inspection reports and triage; site inspections during night closures; logbooks as structure history; short reports on maintenance measures (KBU)",
+      "phases": "Operation / Maintenance"
+    },
+    {
+      "id": "zbt2",
+      "start": "2026",
       "end": null,
       "featured": true,
+      "name": "Zimmerberg Base Tunnel 2 (ZBT2)",
+      "country": "Switzerland",
+      "function": "Checking Engineer",
+      "client": "SBB Infrastructure",
+      "cost": null,
+      "description": "New line between Zurich and Zug, about 10.8 km long, with two single-track tunnels and 23 cross passages. Connects in the north to the existing Zimmerberg Base Tunnel, in the south to the Litti portal area (Baar). Excavation in the Upper Freshwater Molasse with swelling marls, overburden up to 430 m.",
+      "services": "Independent checking of basis of design, design criteria, structural calculations and drawings: conventional excavation, cut-and-cover tunnel and ramp, retaining structures, shafts; own comparative calculations (Plaxis 2D, AxisVM)",
+      "phases": "Approval design"
+    },
+    {
+      "id": "gare-de-lausanne",
+      "start": "2025",
+      "end": "2026",
+      "featured": false,
       "name": "Gare de Lausanne (Nouveau Métro)",
       "country": "Switzerland",
-      "function": "Project Manager",
+      "function": "Project Manager / Senior Tunnel Engineer",
       "client": "SBB / CFF",
       "cost": null,
       "description": "As part of the SBB programme «Léman 2030», Lausanne station is being comprehensively renewed: new platforms and underpasses while train operations continue. First section in service in 2030, full completion by 2037.",
       "services": "Independent checking of the structural calculations (equivalent to a Category 3 check, UK): bored pile walls, micropiles, top-down construction, excavation support; geotechnical inspection; risk management",
-      "phases": "Preliminary design / Tender"
+      "phases": "Approval design"
     },
     {
       "id": "alto-maipo",
@@ -199,7 +227,7 @@
       "featured": false,
       "name": "AQUANOVO drinking water supply, Zurich",
       "country": "Switzerland",
-      "function": "Project Manager / Senior Tunnel Engineer",
+      "function": "Senior Tunnel Engineer",
       "client": "City of Zurich",
       "cost": null,
       "description": "Planning of a new drinking water transmission main for the City of Zurich. Comparison of seven construction variants (1A–2B) using microtunnelling, horizontal directional drilling, TBM and open-cut construction.",
@@ -213,7 +241,7 @@
       "featured": true,
       "name": "Cargo sous terrain",
       "country": "Switzerland",
-      "function": "Project Manager / Senior Tunnel Engineer",
+      "function": "Project Manager",
       "client": "CST",
       "cost": null,
       "description": "Underground network for automated, electric freight transport in Switzerland. The design covers a 75 km single-tube tunnel, mostly bored by TBM with SCL sections, plus shafts and portals.",
