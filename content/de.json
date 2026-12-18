@@ -375,6 +375,20 @@
       "phases": "Ausführungsplanung"
     },
     {
+      "id": "boyneburg-holstein",
+      "start": "2015",
+      "end": "2016",
+      "featured": false,
+      "name": "Tunnel Boyneburg und Tunnel Holstein",
+      "country": "Deutschland",
+      "function": "Statiker / Koordination",
+      "client": "DEGES",
+      "cost": null,
+      "description": "Zwei Tunnel an der A44 Kassel–Herleshausen (Hessen).",
+      "services": "Koordination der Projektierung in einem kleinen Team von Statikern",
+      "phases": "Entwurfsplanung"
+    },
+    {
       "id": "arlberg",
       "start": "2015",
       "end": "2016",
@@ -431,6 +445,20 @@
       "phases": "Ausführungsplanung"
     },
     {
+      "id": "crossrail-farringdon",
+      "start": "2011",
+      "end": "2012",
+      "featured": false,
+      "name": "Crossrail, Station Farringdon, London",
+      "country": "Grossbritannien",
+      "function": "Statiker",
+      "client": "Crossrail Ltd",
+      "cost": null,
+      "description": "Station Farringdon der Crossrail-Linie in London.",
+      "services": "Berechnung und Bemessung verschiedener Querschnitte der Station Farringdon",
+      "phases": "Ausführungsplanung"
+    },
+    {
       "id": "himmelreich",
       "start": "2011",
       "end": "2011",
@@ -443,6 +471,20 @@
       "description": "Tunnel von rund 1 045 m Länge in der Umfahrung Hausmannstätten (B73, Steiermark).",
       "services": "Berechnung und Bemessung der Tunnelquerschnitte; Ausschalstatik der Zwischendecke (Bestimmung des Ausschalzeitpunkts)",
       "phases": "Ausführungsplanung"
+    },
+    {
+      "id": "pummersdorf",
+      "start": "2009",
+      "end": "2012",
+      "featured": false,
+      "name": "Tunnel Pummersdorf, Umfahrung St. Pölten",
+      "country": "Österreich",
+      "function": "Statiker",
+      "client": "ÖBB",
+      "cost": null,
+      "description": "Tunnel der ÖBB-Umfahrung St. Pölten.",
+      "services": "Vorbemessung von Aussen- und Innenschale, Bemessung der Schächte; Berechnung der Portalwände für Anprall; 3D-Berechnung und Bemessung eines 30 m hohen Notausstiegsschachts",
+      "phases": "Entwurfsplanung / Ausführungsplanung"
     },
     {
       "id": "rn43",

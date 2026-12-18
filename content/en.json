@@ -375,6 +375,20 @@
       "phases": "Detailed design"
     },
     {
+      "id": "boyneburg-holstein",
+      "start": "2015",
+      "end": "2016",
+      "featured": false,
+      "name": "Boyneburg tunnel and Holstein tunnel",
+      "country": "Germany",
+      "function": "Structural Engineer / Design Coordinator",
+      "client": "DEGES",
+      "cost": null,
+      "description": "Two tunnels on the A44 motorway Kassel–Herleshausen (Hesse).",
+      "services": "Coordination of the design within a small team of structural engineers",
+      "phases": "Preliminary design"
+    },
+    {
       "id": "arlberg",
       "start": "2015",
       "end": "2016",
@@ -431,6 +445,20 @@
       "phases": "Detailed design"
     },
     {
+      "id": "crossrail-farringdon",
+      "start": "2011",
+      "end": "2012",
+      "featured": false,
+      "name": "Crossrail, Farringdon Station, London",
+      "country": "United Kingdom",
+      "function": "Structural Engineer",
+      "client": "Crossrail Ltd",
+      "cost": null,
+      "description": "Farringdon Station on the Crossrail line in London.",
+      "services": "Analysis and design of various cross sections of Farringdon Station",
+      "phases": "Detailed design"
+    },
+    {
       "id": "himmelreich",
       "start": "2011",
       "end": "2011",
@@ -443,6 +471,20 @@
       "description": "Tunnel of about 1,045 m on the Hausmannstätten bypass (B73, Styria).",
       "services": "Analysis and design of the tunnel cross-sections; formwork stripping analysis of the false ceiling (stripping time)",
       "phases": "Detailed design"
+    },
+    {
+      "id": "pummersdorf",
+      "start": "2009",
+      "end": "2012",
+      "featured": false,
+      "name": "Pummersdorf tunnel, St. Pölten bypass",
+      "country": "Austria",
+      "function": "Structural Engineer",
+      "client": "ÖBB",
+      "cost": null,
+      "description": "Tunnel on the ÖBB bypass of St. Pölten.",
+      "services": "Preliminary analysis of the outer and inner lining, design of the shafts; analysis of the portal walls for vehicle impact; 3D analysis and design of a 30 m high emergency exit shaft",
+      "phases": "Preliminary design / Detailed design"
     },
     {
       "id": "rn43",
