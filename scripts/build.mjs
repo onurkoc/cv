@@ -87,6 +87,18 @@ await writeFile(s('_headers'), `/*
 /og.png
   Cache-Control: public, max-age=86400
 `);
+// Druckansichten vorab erzeugen; ihr Inhalt (Text, CSS, Foto) ergibt die Versionskennung der PDF-Links
+const fontsUrl = pathToFileURL(p('src', 'fonts')).href;
+const css = (await readFile(p('src', 'print.css'), 'utf8')).replaceAll('FONTS', fontsUrl);
+const printPhoto = p('src', 'img', 'onur-koc-print.jpg');
+const photoBuf = await readFile(printPhoto);
+const printHtml = {};
+A.pdf = {};
+for (const l of langs) {
+  printHtml[l] = renderPrint(content[l], css, pathToFileURL(printPhoto).href);
+  const v = createHash('sha256').update(printHtml[l]).update(photoBuf).digest('hex').slice(0, 8);
+  A.pdf[content[l].meta.pdf_file] = `${content[l].meta.pdf_file}?v=${v}`;
+}
 await writeFile(s('index.html'), renderPage(content.en, content.de.meta.pdf_file, A));
 await writeFile(s('de', 'index.html'), renderPage(content.de, content.en.meta.pdf_file, A));
 await writeFile(s('404.html'), render404(content.en, content.de, A));
@@ -99,8 +111,6 @@ ${['/', '/de/'].map((u) => `<url><loc>https://cv.onurkoc.net${u}</loc><xhtml:lin
 `);
 
 // PDFs und og.png
-const fontsUrl = pathToFileURL(p('src', 'fonts')).href;
-const css = (await readFile(p('src', 'print.css'), 'utf8')).replaceAll('FONTS', fontsUrl);
 await mkdir(p('.build'), { recursive: true });
 const en = content.en.person;
 const ogHtml = `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -117,7 +127,7 @@ const browser = await chromium.launch();
 try {
   for (const l of langs) {
     const file = p('.build', `print-${l}.html`);
-    await writeFile(file, renderPrint(content[l], css, pathToFileURL(p('src', 'img', 'onur-koc-print.jpg')).href));
+    await writeFile(file, printHtml[l]);
     const page = await browser.newPage();
     await page.goto(pathToFileURL(file).href);
     await page.evaluate(() => document.fonts.ready);

@@ -60,6 +60,8 @@ export function statValue(v) {
 }
 
 export function renderPage(c, otherPdf, A) {
+  // PDF-Link mit Versionskennung (A.pdf), damit Caches nach Änderungen die neue Fassung liefern
+  const pdfHref = (f) => `/${esc((A.pdf && A.pdf[f]) || f)}`;
   const { ui, person: P, meta } = c;
   const lang = meta.lang;
   const otherLang = lang === 'en' ? 'de' : 'en';
@@ -148,7 +150,7 @@ export function renderPage(c, otherPdf, A) {
       <p class="hero-id">${P.roles.map(esc).join('<br>')}<br>${esc(P.location)}</p>
       <p class="hero-summary">${esc(P.intro)}</p>
       <div class="hero-actions">
-        <a class="btn" href="/${esc(meta.pdf_file)}" download>${esc(ui.download)}${ico('down')}</a>
+        <a class="btn" href="${pdfHref(meta.pdf_file)}" download="${esc(meta.pdf_file)}">${esc(ui.download)}${ico('down')}</a>
         <a class="link-strong" href="#work">${esc(ui.featured)}${ico('right')}</a>
       </div>
     </div>
@@ -215,8 +217,8 @@ ${pubs}
     <div class="cv-actions">
       <span class="cv-label">${esc(ui.pdf_download)}</span>
       <div class="cv-buttons">
-        <a class="btn-white" href="/${esc(meta.pdf_file)}" download>${lang === 'en' ? 'English' : 'Deutsch'}${ico('down')}</a>
-        <a class="btn-outline" href="/${esc(otherPdf)}" download hreflang="${otherLang}" lang="${otherLang}">${lang === 'en' ? 'Deutsch' : 'English'}${ico('down')}</a>
+        <a class="btn-white" href="${pdfHref(meta.pdf_file)}" download="${esc(meta.pdf_file)}">${lang === 'en' ? 'English' : 'Deutsch'}${ico('down')}</a>
+        <a class="btn-outline" href="${pdfHref(otherPdf)}" download="${esc(otherPdf)}" hreflang="${otherLang}" lang="${otherLang}">${lang === 'en' ? 'Deutsch' : 'English'}${ico('down')}</a>
       </div>
     </div>
     <div class="cv-contact">
